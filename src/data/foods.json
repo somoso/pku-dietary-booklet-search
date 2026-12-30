@@ -1,0 +1,5464 @@
+{
+  "source": {
+    "title": "Dietary Information Booklet",
+    "publisher": "NSPKU",
+    "edition": "2026 (042026)",
+    "url": "https://www.nspku.org",
+    "audience": "People with PKU prescribed up to 15 g protein a day"
+  },
+  "exchangeDefinition": "1 exchange = 1 g protein or 50 mg phenylalanine",
+  "foods": [
+    {
+      "id": "acai-berry-powder",
+      "name": "Açaí berry powder",
+      "light": "amber",
+      "category": "Fruit",
+      "exchange": {
+        "type": "measured",
+        "amount": 15,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "acesulfame-k-e950",
+      "name": "Acesulfame K (E950)",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "ackee",
+      "name": "Ackee",
+      "light": "amber",
+      "category": "Fruit",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "agave-syrup",
+      "name": "Agave syrup",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "apples",
+      "name": "Apples",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "apricots",
+      "name": "Apricots",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "aquafaba",
+      "name": "Aquafaba",
+      "light": "amber",
+      "category": "Baking & starches",
+      "exchange": {
+        "type": "measured",
+        "amount": 100,
+        "unit": "ml",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "This is the liquid from chickpeas.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "chickpea water"
+      ],
+      "page": 10
+    },
+    {
+      "id": "arrowroot",
+      "name": "Arrowroot",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "artichoke",
+      "name": "Artichoke",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Applies to globe and Jerusalem artichokes.",
+          "page": 13
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "globe artichoke",
+        "jerusalem artichoke"
+      ],
+      "page": 13
+    },
+    {
+      "id": "asparagus",
+      "name": "Asparagus",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "White asparagus is listed separately, as exchange-free.",
+          "page": 13
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "aspartame-e951",
+      "name": "Aspartame (E951)",
+      "light": "red",
+      "category": "Sweeteners",
+      "notes": [
+        {
+          "text": "Aspartame contains phenylalanine and should not be taken.",
+          "page": 20
+        },
+        {
+          "text": "Found in some fizzy drinks, squashes, cordials, alcoholic drinks, puddings, jellies, ice lollies, ice pops, crisps, chewing gums and mints.",
+          "page": 20
+        },
+        {
+          "text": "Also in some tabletop and granulated sweeteners, such as Canderel, Flix and Silver Spoon’s “Half Spoon”.",
+          "page": 20
+        },
+        {
+          "text": "Labels will say “Aspartame”, “E951” or “Contains a source of phenylalanine”.",
+          "page": 20
+        },
+        {
+          "text": "Some medicines contain it too. Check the patient information sheet or ask your pharmacist.",
+          "page": 20
+        }
+      ],
+      "aliases": [
+        "canderel",
+        "flix",
+        "half spoon",
+        "diet drinks",
+        "fizzy drinks",
+        "chewing gum",
+        "squash drink"
+      ],
+      "page": 9
+    },
+    {
+      "id": "aubergine",
+      "name": "Aubergine",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "A useful exchange-free “meat replacement” in stews, casseroles and curries.",
+          "page": 23
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "eggplant",
+        "brinjal"
+      ],
+      "page": 13
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "baby-corn",
+      "name": "Baby corn",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Not the same as sweetcorn kernels or corn on the cob, which are both exchange foods.",
+          "page": 15
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "baby-spinach",
+      "name": "Baby spinach",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 25,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "baking-powder",
+      "name": "Baking powder",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "bamboo-shoots",
+      "name": "Bamboo shoots",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "banana-blossom",
+      "name": "Banana blossom",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "banana-chips",
+      "name": "Banana chips",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "bananas",
+      "name": "Bananas",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "barley-sugar-sweets",
+      "name": "Barley sugar sweets",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "beansprouts",
+      "name": "Beansprouts",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "bean sprouts"
+      ],
+      "page": 11
+    },
+    {
+      "id": "beef",
+      "name": "Beef",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "steak",
+        "mince",
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "beetroot",
+      "name": "Beetroot",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "beet"
+      ],
+      "page": 13
+    },
+    {
+      "id": "bicarbonate-of-soda",
+      "name": "Bicarbonate of soda",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [
+        "baking soda"
+      ],
+      "page": 14
+    },
+    {
+      "id": "bilberries",
+      "name": "Bilberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "biscuits",
+      "name": "Biscuits",
+      "light": "red",
+      "category": "Bread, pasta & cereals",
+      "notes": [
+        {
+          "text": "Made with flour.",
+          "page": 9
+        },
+        {
+          "text": "A low protein version is available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [
+        "cookies"
+      ],
+      "page": 9
+    },
+    {
+      "id": "blackberries",
+      "name": "Blackberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "blueberries",
+      "name": "Blueberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "boiled-potatoes",
+      "name": "Boiled potatoes",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 80,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "new potatoes"
+      ],
+      "page": 10
+    },
+    {
+      "id": "boiled-sweets",
+      "name": "Boiled sweets",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "light": "red",
+      "category": "Bread, pasta & cereals",
+      "notes": [
+        {
+          "text": "Made with flour.",
+          "page": 9
+        },
+        {
+          "text": "A low protein version is available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [
+        "toast",
+        "rolls"
+      ],
+      "page": 9
+    },
+    {
+      "id": "breadfruit",
+      "name": "Breadfruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "breakfast-cereals",
+      "name": "Breakfast cereals",
+      "light": "amber",
+      "category": "Bread, pasta & cereals",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Use the protein value per 100 g on the label to work out the exchange amount.",
+          "page": 11
+        }
+      ],
+      "aliases": [
+        "porridge",
+        "oats",
+        "muesli"
+      ],
+      "page": 11
+    },
+    {
+      "id": "broad-beans",
+      "name": "Broad beans",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 20,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "fava beans"
+      ],
+      "page": 10
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Applies to all types.",
+          "page": 10
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "tenderstem",
+        "purple sprouting"
+      ],
+      "page": 10
+    },
+    {
+      "id": "brown-sauce",
+      "name": "Brown sauce",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Usually exchange-free.",
+          "page": 23
+        },
+        {
+          "text": "If it contains wheat, rye or rice flour and more than 1 g protein per 100 g, weigh it as an exchange food.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "hp sauce"
+      ],
+      "page": 23,
+      "conditional": true
+    },
+    {
+      "id": "brown-sugar",
+      "name": "Brown sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "brussels-sprouts",
+      "name": "Brussels sprouts",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "Beef and chicken burgers.",
+          "page": 9
+        },
+        {
+          "text": "Low protein burger mixes are available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [
+        "beef burger",
+        "chicken burger",
+        "hamburger"
+      ],
+      "page": 9
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "light": "green",
+      "category": "Fats & oils",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "cactus",
+      "name": "Cactus",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "cakes",
+      "name": "Cakes",
+      "light": "red",
+      "category": "Bread, pasta & cereals",
+      "notes": [
+        {
+          "text": "Made with flour.",
+          "page": 9
+        },
+        {
+          "text": "A low protein version is available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 9
+    },
+    {
+      "id": "callaloo",
+      "name": "Callaloo",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "candied-angelica",
+      "name": "Candied angelica",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "candied-peel",
+      "name": "Candied peel",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "candy-floss",
+      "name": "Candy floss",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [
+        "cotton candy"
+      ],
+      "page": 15
+    },
+    {
+      "id": "candy-sherbet",
+      "name": "Candy sherbet",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "cane-sugar",
+      "name": "Cane sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "canned-meat",
+      "name": "Canned meat",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "For example corned beef.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "corned beef",
+        "tinned meat",
+        "spam"
+      ],
+      "page": 9
+    },
+    {
+      "id": "canned-new-potatoes",
+      "name": "Canned new potatoes",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 100,
+        "unit": "g",
+        "state": "drained weight"
+      },
+      "notes": [],
+      "aliases": [
+        "tinned potatoes"
+      ],
+      "page": 10
+    },
+    {
+      "id": "caperberries",
+      "name": "Caperberries",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "capers",
+      "name": "Capers",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "carrots",
+      "name": "Carrots",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "cassava",
+      "name": "Cassava",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "yuca",
+        "manioc"
+      ],
+      "page": 13
+    },
+    {
+      "id": "cassava-crisps",
+      "name": "Cassava crisps",
+      "light": "green",
+      "category": "Snacks & ready foods",
+      "notes": [
+        {
+          "text": "Check for aspartame in flavoured cassava crisps.",
+          "page": 13
+        },
+        {
+          "text": "Crisps made from tapioca or cassava do not need to be weighed if all the ingredients are exchange-free. Ask your dietitian to check for you.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "chips",
+        "tapioca crisps"
+      ],
+      "page": 13
+    },
+    {
+      "id": "cassava-flour",
+      "name": "Cassava flour",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "caster-sugar",
+      "name": "Caster sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "cavolo-nero",
+      "name": "Cavolo nero",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "black kale",
+        "tuscan kale"
+      ],
+      "page": 10
+    },
+    {
+      "id": "celeriac",
+      "name": "Celeriac",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "celery root"
+      ],
+      "page": 13
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "cereal-bars",
+      "name": "Cereal bars",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Several useful bars are 1, 1.5 or 2 exchanges each.",
+          "page": 22
+        },
+        {
+          "text": "Some may contain gelatine but are suitable provided they are counted as exchange foods.",
+          "page": 22
+        }
+      ],
+      "aliases": [],
+      "page": 22
+    },
+    {
+      "id": "chard",
+      "name": "Chard",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Applies to rainbow and ruby chard.",
+          "page": 10
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "swiss chard"
+      ],
+      "page": 10
+    },
+    {
+      "id": "chayote",
+      "name": "Chayote",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "christophine",
+        "cho cho"
+      ],
+      "page": 13
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese",
+      "light": "red",
+      "category": "Dairy & eggs",
+      "notes": [
+        {
+          "text": "All dairy-based cheese, including cheese spreads.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "cheddar",
+        "mozzarella",
+        "cheese spread",
+        "cream cheese"
+      ],
+      "page": 9
+    },
+    {
+      "id": "cherries",
+      "name": "Cherries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "chestnuts",
+      "name": "Chestnuts",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 40,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Water chestnuts are a different food and are exchange-free.",
+          "page": 13
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "chewy-sweets",
+      "name": "Chewy sweets",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Exchange-free if all the ingredients are clearly exchange-free, even when no protein value is given.",
+          "page": 19
+        }
+      ],
+      "aliases": [],
+      "page": 19,
+      "conditional": true
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "poultry",
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "chicory",
+      "name": "Chicory",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "chips-uncoated",
+      "name": "Chips, uncoated",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 45,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Look out for coated vegetables such as chips or wedges. A wheat or rice flour coating contains protein, so work out the exchange from the label.",
+          "page": 11
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "fries",
+        "french fries"
+      ],
+      "page": 10
+    },
+    {
+      "id": "choi-sum",
+      "name": "Choi sum",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "clementines",
+      "name": "Clementines",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "coated-chips-and-wedges",
+      "name": "Coated chips and wedges",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "May be coated with wheat or rice flour, which contains protein. Calculate them as exchange foods.",
+          "page": 11
+        }
+      ],
+      "aliases": [
+        "potato wedges",
+        "fries"
+      ],
+      "page": 11
+    },
+    {
+      "id": "coconut-aminos",
+      "name": "Coconut aminos",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Similar to soya sauce.",
+          "page": 14
+        }
+      ],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "coconut-products",
+      "name": "Coconut products",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Use the protein value per 100 g on the label to work out the exchange amount.",
+          "page": 11
+        }
+      ],
+      "aliases": [
+        "coconut milk",
+        "coconut cream",
+        "coconut yoghurt"
+      ],
+      "page": 11
+    },
+    {
+      "id": "coffee-whiteners-and-non-dairy-creams",
+      "name": "Coffee whiteners and non-dairy creams",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Useful store cupboard items. Protein varies from product to product, so check the label.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "coffee mate",
+        "creamer"
+      ],
+      "page": 22
+    },
+    {
+      "id": "corn-on-the-cob",
+      "name": "Corn on the cob",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 55,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Not the same as baby corn, which is exchange-free.",
+          "page": 15
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "sweetcorn",
+        "maize"
+      ],
+      "page": 10
+    },
+    {
+      "id": "cornflakes-harvest-morn",
+      "name": "Cornflakes (Harvest Morn)",
+      "light": "amber",
+      "category": "Bread, pasta & cereals",
+      "exchange": {
+        "type": "measured",
+        "amount": 14,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "An example for this brand. Other cereals vary, so check the label.",
+          "page": 5
+        }
+      ],
+      "aliases": [
+        "corn flakes",
+        "cereal"
+      ],
+      "page": 5
+    },
+    {
+      "id": "cornflour-maize-starch",
+      "name": "Cornflour (maize starch)",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "This does not include cornmeal.",
+          "page": 15
+        }
+      ],
+      "aliases": [
+        "cornstarch"
+      ],
+      "page": 15
+    },
+    {
+      "id": "courgette",
+      "name": "Courgette",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "zucchini"
+      ],
+      "page": 13
+    },
+    {
+      "id": "cows-milk",
+      "name": "Cow’s milk",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "measured",
+        "amount": 30,
+        "unit": "ml",
+        "state": null
+      },
+      "notes": [],
+      "aliases": [
+        "cows milk",
+        "dairy milk"
+      ],
+      "page": 10
+    },
+    {
+      "id": "cranberries",
+      "name": "Cranberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "cream-of-tartar",
+      "name": "Cream of tartar",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "crisps",
+      "name": "Crisps",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Check the protein for each packet. Many contain 1 exchange per bag and some only 0.5, but others may be much higher.",
+          "page": 22
+        },
+        {
+          "text": "Check that aspartame is not added.",
+          "page": 22
+        },
+        {
+          "text": "No need to weigh if already packed as a pre-measured portion.",
+          "page": 11
+        }
+      ],
+      "aliases": [
+        "potato crisps",
+        "chips"
+      ],
+      "page": 22
+    },
+    {
+      "id": "crispy-onions",
+      "name": "Crispy onions",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Should be counted as an exchange food.",
+          "page": 15
+        }
+      ],
+      "aliases": [
+        "fried onions"
+      ],
+      "page": 15
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "currants",
+      "name": "Currants",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "Applies to blackcurrants, redcurrants and white currants.",
+          "page": 12
+        },
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "blackcurrants",
+        "redcurrants",
+        "white currants"
+      ],
+      "page": 12
+    },
+    {
+      "id": "curry-paste",
+      "name": "Curry paste",
+      "light": "amber",
+      "category": "Herbs, spices & sauces",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "May contain exchange ingredients. Check the label.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "curry-powder",
+      "name": "Curry powder",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Curry powders, mustard powder and spices are high in protein, but count as exchange-free because only small amounts are used.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "curry-sauce-mix-mcdonnells",
+      "name": "Curry sauce mix (McDonnells)",
+      "light": "amber",
+      "category": "Herbs, spices & sauces",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "ml",
+        "state": "as prepared"
+      },
+      "notes": [
+        {
+          "text": "An easy hot sauce that needs only water.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "mcdonnell's",
+        "mcdonells"
+      ],
+      "page": 23
+    },
+    {
+      "id": "custard-apples",
+      "name": "Custard apples",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "custard-powder-traditional",
+      "name": "Custard powder, traditional",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "Traditional powder only: the ingredients will be cornflour, sugar, flavouring and colour.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15,
+      "conditional": true
+    },
+    {
+      "id": "cyclamate-e952",
+      "name": "Cyclamate (E952)",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "damsons",
+      "name": "Damsons",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "dates",
+      "name": "Dates",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "demerara-sugar",
+      "name": "Demerara sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "double-cream",
+      "name": "Double cream",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "ml",
+        "state": null
+      },
+      "notes": [],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "dragon-fruit",
+      "name": "Dragon fruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "pitaya"
+      ],
+      "page": 12,
+      "flag": "The booklet prints this as “Dragon fruit crisps – apple, pineapple”, which looks like two entries run together. We have listed dragon fruit as green. Check with your dietitian if unsure."
+    },
+    {
+      "id": "duck",
+      "name": "Duck",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "poultry",
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "dudhi",
+      "name": "Dudhi",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "bottle gourd",
+        "lauki",
+        "calabash"
+      ],
+      "page": 13
+    },
+    {
+      "id": "eddoes",
+      "name": "Eddoes",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "A useful exchange-free replacement for potato.",
+          "page": 23
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "eggs",
+      "name": "Eggs",
+      "light": "red",
+      "category": "Dairy & eggs",
+      "notes": [
+        {
+          "text": "All varieties, including liquid pasteurised egg.",
+          "page": 9
+        },
+        {
+          "text": "Low protein egg replacer is available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 9
+    },
+    {
+      "id": "endive",
+      "name": "Endive",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "fennel",
+      "name": "Fennel",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "figs",
+      "name": "Figs",
+      "light": "amber",
+      "category": "Fruit",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": "raw weight"
+      },
+      "notes": [],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties, including frozen and tinned fish.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "tuna",
+        "salmon",
+        "cod",
+        "haddock",
+        "sardines",
+        "fish fingers"
+      ],
+      "page": 9
+    },
+    {
+      "id": "flavour-straws",
+      "name": "Flavour straws",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Choose ones without milk or aspartame.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15,
+      "conditional": true
+    },
+    {
+      "id": "flour",
+      "name": "Flour",
+      "light": "red",
+      "category": "Bread, pasta & cereals",
+      "notes": [
+        {
+          "text": "Avoid flour and foods containing it.",
+          "page": 9
+        },
+        {
+          "text": "A low protein version is available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [
+        "wheat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "food-colourings",
+      "name": "Food colourings",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "Applies to gels, liquids and pastes.",
+          "page": 14
+        }
+      ],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "food-flavourings",
+      "name": "Food flavourings",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "For example almond essence, peppermint and vanilla.",
+          "page": 14
+        }
+      ],
+      "aliases": [
+        "vanilla essence",
+        "almond essence",
+        "peppermint essence"
+      ],
+      "page": 14
+    },
+    {
+      "id": "foods-with-added-pea-or-lentil-protein",
+      "name": "Foods with added pea or lentil protein",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Some foods have added protein such as pea or lentil protein. Always check the label.",
+          "page": 11
+        }
+      ],
+      "aliases": [
+        "pea protein",
+        "lentil protein"
+      ],
+      "page": 11
+    },
+    {
+      "id": "fructose",
+      "name": "Fructose",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "fruit-bars",
+      "name": "Fruit bars",
+      "light": "green",
+      "category": "Snacks & ready foods",
+      "notes": [
+        {
+          "text": "Exchange-free if all the ingredients are clearly exchange-free, even if the protein on the label suggests otherwise.",
+          "page": 19
+        }
+      ],
+      "aliases": [],
+      "page": 19,
+      "conditional": true
+    },
+    {
+      "id": "fruit-crisps",
+      "name": "Fruit crisps",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Fruit crisps such as melon or pineapple should be counted as exchange foods.",
+          "page": 15
+        }
+      ],
+      "aliases": [
+        "apple crisps",
+        "pineapple crisps",
+        "melon crisps"
+      ],
+      "page": 15,
+      "flag": "The booklet is inconsistent: page 12 (green list) prints “Dragon fruit crisps – apple, pineapple”, but page 15 says to count fruit crisps as exchanges. We show the more cautious advice. Check with your dietitian."
+    },
+    {
+      "id": "fruit-mincemeat",
+      "name": "Fruit mincemeat",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "mince pie filling"
+      ],
+      "page": 12
+    },
+    {
+      "id": "fruit-pie-filling",
+      "name": "Fruit pie filling",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "pie filling"
+      ],
+      "page": 12
+    },
+    {
+      "id": "fruit-salad",
+      "name": "Fruit salad",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "fruit-sorbets",
+      "name": "Fruit sorbets",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [
+        "sorbet"
+      ],
+      "page": 15
+    },
+    {
+      "id": "fruit-sugar",
+      "name": "Fruit sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "fruit-syrup",
+      "name": "Fruit syrup",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "galangal",
+      "name": "Galangal",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "game",
+      "name": "Game",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "venison",
+        "pheasant",
+        "rabbit",
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "gelatine",
+      "name": "Gelatine",
+      "light": "red",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "Best avoided, as it is high in protein.",
+          "page": 22
+        },
+        {
+          "text": "Jellies thickened with gelatine contain more than 0.5 g protein per 100 g and are best avoided.",
+          "page": 22
+        },
+        {
+          "text": "Sweets with added gelatine are exchange-free if they contain 0.5 g protein per 100 g or less.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "gelatin",
+        "jelly"
+      ],
+      "page": 22
+    },
+    {
+      "id": "gherkin",
+      "name": "Gherkin",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "pickle",
+        "pickled cucumber"
+      ],
+      "page": 13
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "glace-cherries",
+      "name": "Glacé cherries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "glucose",
+      "name": "Glucose",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "dextrose"
+      ],
+      "page": 13
+    },
+    {
+      "id": "goji-berries",
+      "name": "Goji berries",
+      "light": "red",
+      "category": "Fruit",
+      "notes": [],
+      "aliases": [],
+      "page": 9
+    },
+    {
+      "id": "golden-syrup",
+      "name": "Golden syrup",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "gooseberries",
+      "name": "Gooseberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "granulated-sugar",
+      "name": "Granulated sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "grapefruit",
+      "name": "Grapefruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "grapes",
+      "name": "Grapes",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "green-beans",
+      "name": "Green beans",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Applies to dwarf, French and runner beans.",
+          "page": 13
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "french beans",
+        "runner beans",
+        "dwarf beans"
+      ],
+      "page": 13
+    },
+    {
+      "id": "greengages",
+      "name": "Greengages",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "guavas",
+      "name": "Guavas",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "ham",
+      "name": "Ham",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "hearts-of-palm-whole",
+      "name": "Hearts of palm, whole",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "palm hearts"
+      ],
+      "page": 11
+    },
+    {
+      "id": "herbs-and-spices",
+      "name": "Herbs and spices",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "All herbs and spices, fresh and dried, such as basil, oregano, sage and rosemary.",
+          "page": 14
+        },
+        {
+          "text": "Curry powders, mustard powder and spices are high in protein, but count as exchange-free because only small amounts are used.",
+          "page": 15
+        }
+      ],
+      "aliases": [
+        "basil",
+        "oregano",
+        "sage",
+        "rosemary",
+        "parsley",
+        "coriander",
+        "cumin",
+        "paprika"
+      ],
+      "page": 14
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "ice-cream",
+      "name": "Ice cream",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Use the protein value per 100 g on the label to work out the exchange amount.",
+          "page": 11
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "icing-sugar",
+      "name": "Icing sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "powdered sugar"
+      ],
+      "page": 13
+    },
+    {
+      "id": "instant-mashed-potato",
+      "name": "Instant mashed potato",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 10,
+        "unit": "g",
+        "state": "dry powder weight"
+      },
+      "notes": [],
+      "aliases": [
+        "smash",
+        "instant mash"
+      ],
+      "page": 10
+    },
+    {
+      "id": "isomalt",
+      "name": "Isomalt",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "jacket-potato",
+      "name": "Jacket potato",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 80,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "baked potato"
+      ],
+      "page": 10
+    },
+    {
+      "id": "jackfruit",
+      "name": "Jackfruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "A useful exchange-free “meat replacement” in stews, casseroles and curries.",
+          "page": 23
+        },
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "jam",
+      "name": "Jam",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "kale",
+      "name": "Kale",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "kalettes",
+      "name": "Kalettes",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 40,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "flower sprouts"
+      ],
+      "page": 11
+    },
+    {
+      "id": "karela",
+      "name": "Karela",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "bitter melon",
+        "bitter gourd"
+      ],
+      "page": 13
+    },
+    {
+      "id": "kiwi-fruit",
+      "name": "Kiwi fruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "kiwifruit"
+      ],
+      "page": 12
+    },
+    {
+      "id": "kohl-rabi",
+      "name": "Kohl rabi",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "kohlrabi"
+      ],
+      "page": 13
+    },
+    {
+      "id": "konnyaku",
+      "name": "Konnyaku",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "Sometimes used to make noodles and rice.",
+          "page": 15
+        }
+      ],
+      "aliases": [
+        "konjac",
+        "shirataki"
+      ],
+      "page": 15
+    },
+    {
+      "id": "kumquats",
+      "name": "Kumquats",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "lactitol",
+      "name": "Lactitol",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "lamb",
+      "name": "Lamb",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "leeks",
+      "name": "Leeks",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "lemons",
+      "name": "Lemons",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "limes",
+      "name": "Limes",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "loganberries",
+      "name": "Loganberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "longan-fruit",
+      "name": "Longan fruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "dragon eye"
+      ],
+      "page": 12
+    },
+    {
+      "id": "lotus-roots",
+      "name": "Lotus roots",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "low-protein-biscuits-and-cakes",
+      "name": "Low protein biscuits and cakes",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-bread-and-breadcrumbs",
+      "name": "Low protein bread and breadcrumbs",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Fresh low protein bread has a short shelf life. Freeze it straight after delivery, for no longer than three months.",
+          "page": 17
+        },
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-breakfast-cereals",
+      "name": "Low protein breakfast cereals",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-burger-sausages-and-fish-mixes",
+      "name": "Low protein burger, sausages and fish mixes",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-cake-mixes-pancake-and-waffle-mixes",
+      "name": "Low protein cake mixes, pancake and waffle mixes",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-cheese-sauce",
+      "name": "Low protein cheese sauce",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-chocolate-and-chocolate-spread",
+      "name": "Low protein chocolate and chocolate spread",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-crackers-savoury-sticks-and-crisps",
+      "name": "Low protein crackers, savoury sticks and crisps",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-desserts-and-custard",
+      "name": "Low protein desserts and custard",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Dessert mixes, custard and dessert pots.",
+          "page": 16
+        },
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-egg-replacer-and-scrambled-egg-mix",
+      "name": "Low protein egg replacer and scrambled egg mix",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-flour-and-mixes",
+      "name": "Low protein flour and mixes",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-milk",
+      "name": "Low protein milk",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-pasta",
+      "name": "Low protein pasta",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "For example lasagne and spaghetti.",
+          "page": 16
+        },
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [
+        "lasagne",
+        "spaghetti"
+      ],
+      "page": 16
+    },
+    {
+      "id": "low-protein-pizza-bases",
+      "name": "Low protein pizza bases",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-rice-and-risotto",
+      "name": "Low protein rice and risotto",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-rolls",
+      "name": "Low protein rolls",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "low-protein-yoghurt-mix",
+      "name": "Low protein yoghurt mix",
+      "light": "green",
+      "category": "Prescription foods",
+      "notes": [
+        {
+          "text": "Only available on prescription from your GP. The ordinary version of this food is not exchange-free.",
+          "page": 2
+        },
+        {
+          "text": "New orders can take up to four weeks, so keep enough in stock.",
+          "page": 16
+        }
+      ],
+      "aliases": [],
+      "page": 16
+    },
+    {
+      "id": "lychees",
+      "name": "Lychees",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "maltodextrin",
+      "name": "Maltodextrin",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "mandarins",
+      "name": "Mandarins",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "mange-tout",
+      "name": "Mange tout",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "mangetout",
+        "snow peas"
+      ],
+      "page": 10
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "mannitol",
+      "name": "Mannitol",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "maple-syrup",
+      "name": "Maple syrup",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "margarine",
+      "name": "Margarine",
+      "light": "green",
+      "category": "Fats & oils",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "marmalade",
+      "name": "Marmalade",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "marrow",
+      "name": "Marrow",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "marzipan",
+      "name": "Marzipan",
+      "light": "red",
+      "category": "Nuts, seeds & soya",
+      "notes": [
+        {
+          "text": "Marzipan is almond paste.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "almond paste"
+      ],
+      "page": 9
+    },
+    {
+      "id": "mashed-potato-no-milk",
+      "name": "Mashed potato, no milk",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 80,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "This weight is for mash made without milk.",
+          "page": 10
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "mash"
+      ],
+      "page": 10
+    },
+    {
+      "id": "meat-paste",
+      "name": "Meat paste",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [],
+      "aliases": [],
+      "page": 9
+    },
+    {
+      "id": "meat-pies",
+      "name": "Meat pies",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [],
+      "aliases": [],
+      "page": 9
+    },
+    {
+      "id": "medlars",
+      "name": "Medlars",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "melon",
+      "name": "Melon",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "Applies to all varieties.",
+          "page": 12
+        },
+        {
+          "text": "Melon crisps should be counted as an exchange food.",
+          "page": 15
+        },
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "cantaloupe",
+        "honeydew",
+        "galia"
+      ],
+      "page": 12
+    },
+    {
+      "id": "microgreens",
+      "name": "Microgreens",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "milkshake-syrups-and-powders",
+      "name": "Milkshake syrups and powders",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Only those without milk or aspartame.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15,
+      "conditional": true
+    },
+    {
+      "id": "mint-jelly",
+      "name": "Mint jelly",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "mint-sauce",
+      "name": "Mint sauce",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "mixed-vegetables",
+      "name": "Mixed vegetables",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 30,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "molasses",
+      "name": "Molasses",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "mooli",
+      "name": "Mooli",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "daikon",
+        "white radish"
+      ],
+      "page": 13
+    },
+    {
+      "id": "mulberries",
+      "name": "Mulberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "muscovado-sugar",
+      "name": "Muscovado sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "mushrooms",
+      "name": "Mushrooms",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "A useful exchange-free “meat replacement” in stews, casseroles and curries.",
+          "page": 23
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "mustard-powder",
+      "name": "Mustard powder",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Curry powders, mustard powder and spices are high in protein, but count as exchange-free because only small amounts are used.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "nectarines",
+      "name": "Nectarines",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "nuts",
+      "name": "Nuts",
+      "light": "red",
+      "category": "Nuts, seeds & soya",
+      "notes": [
+        {
+          "text": "All varieties.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "peanuts",
+        "almonds",
+        "cashews",
+        "walnuts",
+        "hazelnuts",
+        "peanut butter"
+      ],
+      "page": 9
+    },
+    {
+      "id": "offal",
+      "name": "Offal",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "For example liver, tongue and kidney.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "liver",
+        "tongue",
+        "kidney"
+      ],
+      "page": 9
+    },
+    {
+      "id": "oil-sprays",
+      "name": "Oil sprays",
+      "light": "green",
+      "category": "Fats & oils",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "okra",
+      "name": "Okra",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "ladies fingers",
+        "bhindi"
+      ],
+      "page": 13
+    },
+    {
+      "id": "olives",
+      "name": "Olives",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Crispy onions should be counted as an exchange food.",
+          "page": 15
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "oranges",
+      "name": "Oranges",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "pak-choi",
+      "name": "Pak choi",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "bok choy"
+      ],
+      "page": 13
+    },
+    {
+      "id": "papaya",
+      "name": "Papaya",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "paw paw",
+        "pawpaw"
+      ],
+      "page": 12
+    },
+    {
+      "id": "parsnips",
+      "name": "Parsnips",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "A useful exchange-free replacement for potato.",
+          "page": 23
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "passion-fruit",
+      "name": "Passion fruit",
+      "light": "amber",
+      "category": "Fruit",
+      "exchange": {
+        "type": "measured",
+        "amount": 40,
+        "unit": "g",
+        "state": "raw weight"
+      },
+      "notes": [],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta",
+      "light": "red",
+      "category": "Bread, pasta & cereals",
+      "notes": [
+        {
+          "text": "Made with flour.",
+          "page": 9
+        },
+        {
+          "text": "A low protein version is available on prescription.",
+          "page": 16
+        }
+      ],
+      "aliases": [
+        "spaghetti",
+        "lasagne",
+        "macaroni"
+      ],
+      "page": 9
+    },
+    {
+      "id": "pea-shoots",
+      "name": "Pea shoots",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 20,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "peaches",
+      "name": "Peaches",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "pears",
+      "name": "Pears",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "peas-and-petit-pois",
+      "name": "Peas and petit pois",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 25,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "garden peas"
+      ],
+      "page": 10
+    },
+    {
+      "id": "peppers",
+      "name": "Peppers",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Applies to all colours.",
+          "page": 13
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "bell pepper",
+        "capsicum"
+      ],
+      "page": 13
+    },
+    {
+      "id": "physalis",
+      "name": "Physalis",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "cape gooseberry"
+      ],
+      "page": 12
+    },
+    {
+      "id": "pickled-vegetables",
+      "name": "Pickled vegetables",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "For example onion, gherkins and red cabbage.",
+          "page": 13
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "pickled onion",
+        "pickled red cabbage"
+      ],
+      "page": 13
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "Pineapple crisps should be counted as an exchange food.",
+          "page": 15
+        },
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "plant-milks-and-creams",
+      "name": "Plant milks and creams",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Any milk product, plant or animal, with more than 0.1 g protein per 100 ml must be measured as an exchange food.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "oat milk",
+        "almond milk",
+        "coconut milk",
+        "rice milk",
+        "dairy free milk",
+        "plant milk"
+      ],
+      "page": 22
+    },
+    {
+      "id": "plantain",
+      "name": "Plantain",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "plums",
+      "name": "Plums",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "No need to weigh if already packed as a pre-measured portion.",
+          "page": 11
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "pork",
+      "name": "Pork",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "potato-croquettes",
+      "name": "Potato croquettes",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 40,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "prickly-pear",
+      "name": "Prickly pear",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "cactus fruit"
+      ],
+      "page": 12
+    },
+    {
+      "id": "prunes",
+      "name": "Prunes",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "psyllium-fibre-and-husks",
+      "name": "Psyllium fibre and husks",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "quince",
+      "name": "Quince",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "quorn",
+      "name": "Quorn",
+      "light": "red",
+      "category": "Nuts, seeds & soya",
+      "notes": [],
+      "aliases": [
+        "mycoprotein"
+      ],
+      "page": 9
+    },
+    {
+      "id": "radicchio",
+      "name": "Radicchio",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "raisins",
+      "name": "Raisins",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "raspberries",
+      "name": "Raspberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "ready-made-puddings",
+      "name": "Ready-made puddings",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Calculate the protein content for each dessert, for example meringue or brandy snap.",
+          "page": 23
+        },
+        {
+          "text": "Useful to serve with fruit, sorbet, plant ice cream, fruit syrups or exchange-free jelly.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "meringue",
+        "brandy snap",
+        "dessert"
+      ],
+      "page": 23
+    },
+    {
+      "id": "rhubarb",
+      "name": "Rhubarb",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "rice-boiled",
+      "name": "Rice, boiled",
+      "light": "amber",
+      "category": "Bread, pasta & cereals",
+      "exchange": {
+        "type": "measured",
+        "amount": 40,
+        "unit": "g",
+        "state": "cooked weight"
+      },
+      "notes": [
+        {
+          "text": "Traditional rice, boiled.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "cooked rice",
+        "basmati",
+        "long grain",
+        "brown rice"
+      ],
+      "page": 23
+    },
+    {
+      "id": "rice-krispies",
+      "name": "Rice Krispies",
+      "light": "amber",
+      "category": "Bread, pasta & cereals",
+      "exchange": {
+        "type": "measured",
+        "amount": 14,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Worked example: 7 g protein per 100 g, so 100 ÷ 7 = 14.3.",
+          "page": 7
+        },
+        {
+          "text": "Recipes change, so check the label.",
+          "page": 7
+        }
+      ],
+      "aliases": [
+        "cereal"
+      ],
+      "page": 7
+    },
+    {
+      "id": "rice-precooked",
+      "name": "Rice, precooked",
+      "light": "amber",
+      "category": "Bread, pasta & cereals",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "For microwave or boil-in-the-bag rice, use the protein content on the product label (cooked or uncooked).",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "microwave rice",
+        "boil in the bag"
+      ],
+      "page": 23
+    },
+    {
+      "id": "rice-uncooked",
+      "name": "Rice, uncooked",
+      "light": "amber",
+      "category": "Bread, pasta & cereals",
+      "exchange": {
+        "type": "measured",
+        "amount": 14,
+        "unit": "g",
+        "state": "uncooked weight"
+      },
+      "notes": [
+        {
+          "text": "Traditional rice, such as basmati, long grain, paella and brown.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "basmati",
+        "long grain",
+        "brown rice",
+        "raw rice",
+        "dry rice"
+      ],
+      "page": 23
+    },
+    {
+      "id": "roast-potatoes",
+      "name": "Roast potatoes",
+      "light": "amber",
+      "category": "Potatoes",
+      "exchange": {
+        "type": "measured",
+        "amount": 55,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "rock-sweets",
+      "name": "Rock (sweets)",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [
+        "seaside rock"
+      ],
+      "page": 15
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": "raw weight"
+      },
+      "notes": [],
+      "aliases": [
+        "arugula"
+      ],
+      "page": 10
+    },
+    {
+      "id": "romanesco",
+      "name": "Romanesco",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "roman cauliflower"
+      ],
+      "page": 11
+    },
+    {
+      "id": "saccharin-e954",
+      "name": "Saccharin (E954)",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "sago",
+      "name": "Sago",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "This does not include ready-to-serve milk puddings such as sago or tapioca pudding.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "salad-cress",
+      "name": "Salad cress",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "salt-and-pepper",
+      "name": "Salt and pepper",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "samphire",
+      "name": "Samphire",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "satsumas",
+      "name": "Satsumas",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "sausages",
+      "name": "Sausages",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [],
+      "aliases": [
+        "hot dog"
+      ],
+      "page": 9
+    },
+    {
+      "id": "savoy-cabbage",
+      "name": "Savoy cabbage",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "seeds",
+      "name": "Seeds",
+      "light": "red",
+      "category": "Nuts, seeds & soya",
+      "notes": [
+        {
+          "text": "All varieties.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "sunflower seeds",
+        "pumpkin seeds",
+        "sesame",
+        "chia"
+      ],
+      "page": 9
+    },
+    {
+      "id": "sharon-fruit",
+      "name": "Sharon fruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "persimmon",
+        "kaki"
+      ],
+      "page": 12
+    },
+    {
+      "id": "shellfish",
+      "name": "Shellfish",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of fish should be avoided, including shellfish.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "prawns",
+        "crab",
+        "mussels",
+        "lobster",
+        "shrimp"
+      ],
+      "page": 9
+    },
+    {
+      "id": "single-cream",
+      "name": "Single cream",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "measured",
+        "amount": 40,
+        "unit": "ml",
+        "state": null
+      },
+      "notes": [],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "sorbitol",
+      "name": "Sorbitol",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "sour-cream-or-creme-fraiche",
+      "name": "Sour cream or crème fraîche",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "ml",
+        "state": null
+      },
+      "notes": [],
+      "aliases": [
+        "soured cream"
+      ],
+      "page": 10
+    },
+    {
+      "id": "soya-foods",
+      "name": "Soya foods",
+      "light": "red",
+      "category": "Nuts, seeds & soya",
+      "notes": [
+        {
+          "text": "Foods made from soya.",
+          "page": 9
+        },
+        {
+          "text": "Soya sauce is an exception if it has 1.5 g protein per 100 ml or below.",
+          "page": 14
+        }
+      ],
+      "aliases": [
+        "soy",
+        "soybeans",
+        "edamame",
+        "soya milk",
+        "soy milk"
+      ],
+      "page": 9
+    },
+    {
+      "id": "soya-sauce-low-protein-only",
+      "name": "Soya sauce, low protein only",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Exchange-free only if it contains 1.5 g protein per 100 ml or below. Check the label.",
+          "page": 14
+        }
+      ],
+      "aliases": [
+        "soy sauce"
+      ],
+      "page": 14,
+      "conditional": true
+    },
+    {
+      "id": "spaghetti-hoops-in-tomato-sauce",
+      "name": "Spaghetti hoops in tomato sauce",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "measured",
+        "amount": 59,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Worked example: 1.7 g protein per 100 g, so 100 ÷ 1.7 = 59.",
+          "page": 7
+        },
+        {
+          "text": "Recipes change, so check the label.",
+          "page": 7
+        }
+      ],
+      "aliases": [
+        "tinned spaghetti"
+      ],
+      "page": 7
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 25,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "spring-greens",
+      "name": "Spring greens",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "collard greens"
+      ],
+      "page": 10
+    },
+    {
+      "id": "squash",
+      "name": "Squash",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Applies to butternut, acorn and spaghetti squash.",
+          "page": 13
+        },
+        {
+          "text": "Butternut squash is a useful exchange-free replacement for potato.",
+          "page": 23
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "butternut squash",
+        "acorn squash",
+        "spaghetti squash"
+      ],
+      "page": 13
+    },
+    {
+      "id": "star-fruit",
+      "name": "Star fruit",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "carambola"
+      ],
+      "page": 12
+    },
+    {
+      "id": "stevia",
+      "name": "Stevia",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [
+        "steviol glycosides"
+      ],
+      "page": 14
+    },
+    {
+      "id": "strawberries",
+      "name": "Strawberries",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "sucralose-e955",
+      "name": "Sucralose (E955)",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "sugar-snap-peas",
+      "name": "Sugar snap peas",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "sultanas",
+      "name": "Sultanas",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "sunblush-tomatoes",
+      "name": "Sunblush tomatoes",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Sundried tomatoes are different: they are an exchange food.",
+          "page": 10
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "sundried-tomatoes",
+      "name": "Sundried tomatoes",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 50,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Sunblush tomatoes are listed separately, as exchange-free.",
+          "page": 13
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "sun-dried"
+      ],
+      "page": 10
+    },
+    {
+      "id": "swede",
+      "name": "Swede",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [
+        "rutabaga",
+        "neeps"
+      ],
+      "page": 13
+    },
+    {
+      "id": "sweet-potato",
+      "name": "Sweet potato",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "A useful exchange-free replacement for potato.",
+          "page": 23
+        },
+        {
+          "text": "Coated sweet potato fries are an exchange food.",
+          "page": 10
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "sweet-potato-fries-coated",
+      "name": "Sweet potato fries, coated",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 50,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Look out for coated vegetables such as chips or wedges. A wheat or rice flour coating contains protein, so work out the exchange from the label.",
+          "page": 11
+        },
+        {
+          "text": "Plain sweet potato is exchange-free.",
+          "page": 13
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 10
+    },
+    {
+      "id": "sweetcorn-kernels",
+      "name": "Sweetcorn kernels",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 35,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Not the same as baby corn, which is exchange-free.",
+          "page": 15
+        },
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "corn"
+      ],
+      "page": 10
+    },
+    {
+      "id": "sweets-with-a-little-gelatine",
+      "name": "Sweets with a little gelatine",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Exchange-free only if the protein content is 0.5 g per 100 g or less.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "jelly sweets",
+        "gummies"
+      ],
+      "page": 22,
+      "conditional": true
+    },
+    {
+      "id": "tamarillo",
+      "name": "Tamarillo",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [
+        "tree tomato"
+      ],
+      "page": 12
+    },
+    {
+      "id": "tangerines",
+      "name": "Tangerines",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "tapioca-and-tapioca-starch",
+      "name": "Tapioca and tapioca starch",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [
+        {
+          "text": "This does not include ready-to-serve milk puddings such as sago or tapioca pudding.",
+          "page": 15
+        }
+      ],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "tat-soi",
+      "name": "Tat soi",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [
+        "tatsoi"
+      ],
+      "page": 11
+    },
+    {
+      "id": "tofu",
+      "name": "Tofu",
+      "light": "red",
+      "category": "Nuts, seeds & soya",
+      "notes": [],
+      "aliases": [
+        "bean curd"
+      ],
+      "page": 9
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "tomato-and-vegetable-sauces",
+      "name": "Tomato and vegetable sauces",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Exchange-free if all the ingredients are clearly exchange-free, even if the protein on the label suggests otherwise.",
+          "page": 19
+        }
+      ],
+      "aliases": [
+        "pasta sauce",
+        "lasagne sauce",
+        "passata"
+      ],
+      "page": 19,
+      "conditional": true
+    },
+    {
+      "id": "tomato-ketchup",
+      "name": "Tomato ketchup",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [
+        {
+          "text": "Usually exchange-free.",
+          "page": 23
+        },
+        {
+          "text": "If it contains wheat, rye or rice flour and more than 1 g protein per 100 g, weigh it as an exchange food.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "red sauce",
+        "catsup"
+      ],
+      "page": 23,
+      "conditional": true
+    },
+    {
+      "id": "treacle",
+      "name": "Treacle",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [],
+      "aliases": [],
+      "page": 15
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey",
+      "light": "red",
+      "category": "Meat & fish",
+      "notes": [
+        {
+          "text": "All varieties of meat should be avoided.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "poultry",
+        "meat"
+      ],
+      "page": 9
+    },
+    {
+      "id": "turmeric-root",
+      "name": "Turmeric root",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "turnip",
+      "name": "Turnip",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "vegan-or-free-from-cheese",
+      "name": "Vegan or “free from” cheese",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Some vegan or “free from” cheese is suitable. Check the protein content on the label.",
+          "page": 9
+        }
+      ],
+      "aliases": [
+        "dairy free cheese",
+        "plant based cheese"
+      ],
+      "page": 9
+    },
+    {
+      "id": "vegetable-crisps",
+      "name": "Vegetable crisps",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Vegetable crisps are not exchange-free, even when homemade. Turning vegetables into crisps concentrates the phenylalanine.",
+          "page": 15
+        }
+      ],
+      "aliases": [
+        "veg crisps",
+        "beetroot crisps",
+        "parsnip crisps",
+        "kale crisps"
+      ],
+      "page": 15
+    },
+    {
+      "id": "vegetable-cup-soups",
+      "name": "Vegetable cup soups",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Many vegetable Cup a Soups contain 1 to 1.5 exchanges per sachet. Check the label.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "cup a soup",
+        "instant soup"
+      ],
+      "page": 22
+    },
+    {
+      "id": "vegetable-fats-and-oils",
+      "name": "Vegetable fats and oils",
+      "light": "green",
+      "category": "Fats & oils",
+      "notes": [
+        {
+          "text": "Applies to liquid and solid fats.",
+          "page": 14
+        }
+      ],
+      "aliases": [
+        "olive oil",
+        "sunflower oil",
+        "cooking oil"
+      ],
+      "page": 14
+    },
+    {
+      "id": "vegetable-pate-and-spreads",
+      "name": "Vegetable pâté and spreads",
+      "light": "amber",
+      "category": "Snacks & ready foods",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Pâtés such as mushroom, aubergine or roasted pepper are likely to contain exchange ingredients. Weigh them unless all the ingredients are exchange-free.",
+          "page": 23
+        }
+      ],
+      "aliases": [
+        "pate",
+        "mushroom pate"
+      ],
+      "page": 23
+    },
+    {
+      "id": "vegetarian-jellies",
+      "name": "Vegetarian jellies",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Only those without gelatine. Check the label for aspartame.",
+          "page": 15
+        },
+        {
+          "text": "Vegetarian setting agents include gellan, carrageenan, locust, carob and xanthan bean gum.",
+          "page": 22
+        }
+      ],
+      "aliases": [
+        "jelly"
+      ],
+      "page": 15,
+      "conditional": true
+    },
+    {
+      "id": "vine-leaves",
+      "name": "Vine leaves",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 30,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "vinegar",
+      "name": "Vinegar",
+      "light": "green",
+      "category": "Herbs, spices & sauces",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "water-chestnuts",
+      "name": "Water chestnuts",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Ordinary chestnuts are different: they are an exchange food.",
+          "page": 10
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "watercress",
+      "name": "Watercress",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "light": "green",
+      "category": "Fruit",
+      "notes": [
+        {
+          "text": "The fruit list covers fresh, frozen, tinned, raw, puréed, cooked in sugar and dried, except where stated.",
+          "page": 12
+        }
+      ],
+      "aliases": [],
+      "page": 12
+    },
+    {
+      "id": "white-asparagus",
+      "name": "White asparagus",
+      "light": "green",
+      "category": "Vegetables",
+      "notes": [
+        {
+          "text": "Other asparagus is an exchange food.",
+          "page": 10
+        },
+        {
+          "text": "The vegetable list covers fresh, frozen, tinned, raw and puréed, except where stated.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "white-sugar",
+      "name": "White sugar",
+      "light": "green",
+      "category": "Sugar & sweets",
+      "notes": [
+        {
+          "text": "Be aware of low calorie sugars – these may contain aspartame.",
+          "page": 13
+        }
+      ],
+      "aliases": [],
+      "page": 13
+    },
+    {
+      "id": "xanthan-gum",
+      "name": "Xanthan gum",
+      "light": "green",
+      "category": "Baking & starches",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "xylitol",
+      "name": "Xylitol",
+      "light": "green",
+      "category": "Sweeteners",
+      "notes": [],
+      "aliases": [],
+      "page": 14
+    },
+    {
+      "id": "yams",
+      "name": "Yams",
+      "light": "amber",
+      "category": "Vegetables",
+      "exchange": {
+        "type": "measured",
+        "amount": 60,
+        "unit": "g",
+        "state": null
+      },
+      "notes": [
+        {
+          "text": "Weigh after cooking unless otherwise stated.",
+          "page": 10
+        }
+      ],
+      "aliases": [],
+      "page": 11
+    },
+    {
+      "id": "yoghurt",
+      "name": "Yoghurt",
+      "light": "amber",
+      "category": "Dairy & eggs",
+      "exchange": {
+        "type": "label"
+      },
+      "notes": [
+        {
+          "text": "Use the protein value per 100 g on the label to work out the exchange amount.",
+          "page": 11
+        }
+      ],
+      "aliases": [
+        "yogurt"
+      ],
+      "page": 11
+    }
+  ],
+  "guidance": [
+    {
+      "title": "What is an exchange?",
+      "text": "One exchange is the amount of food that contains 1 g of protein or 50 mg of phenylalanine. Your dietitian sets how many you have each day.",
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "title": "Working it out from a label",
+      "text": "Divide 100 by the grams of protein in 100 g. Food with 1.7 g protein per 100 g gives 100 ÷ 1.7 = 59 g for one exchange. For fruit and vegetables, use the listed weights instead.",
+      "pages": [
+        5,
+        7
+      ]
+    },
+    {
+      "title": "Ingredients come first",
+      "text": "If every ingredient is clearly exchange-free, the food is exchange-free, even if the protein figure suggests otherwise. Vegetable crisps are the exception.",
+      "pages": [
+        19
+      ]
+    },
+    {
+      "title": "No nutrition information?",
+      "text": "If it contains exchange ingredients and has no protein figure, it is not appropriate to use until the protein is known.",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "title": "Watch for aspartame",
+      "text": "Look for “Aspartame”, “E951” or “Contains a source of phenylalanine” on food, drink and medicines.",
+      "pages": [
+        20
+      ]
+    },
+    {
+      "title": "Keep checking",
+      "text": "Supermarket recipes can change without warning, so re-read labels on foods you buy often.",
+      "pages": [
+        11
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "page": 11,
+      "printed": "Second list headed “Potatoes” (acai berry powder, ackee … yams)",
+      "shown": "Filed under fruit or vegetables",
+      "reason": "The heading looks like a misprint: none of these foods are potatoes. Weights are unchanged."
+    },
+    {
+      "page": 12,
+      "printed": "“Banana” and “Blossom” on separate lines",
+      "shown": "Banana blossom",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 12,
+      "printed": "“Longan” and “Fruit” on separate lines",
+      "shown": "Longan fruit",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 12,
+      "printed": "Dragon fruit crisps – apple, pineapple (green list)",
+      "shown": "Dragon fruit (green) and Fruit crisps (amber, check the label)",
+      "reason": "This looks like two entries run together. Page 15 says fruit crisps such as melon or pineapple should be counted as exchanges, so the more cautious reading is used."
+    },
+    {
+      "page": 13,
+      "printed": "“Cassava” and “Crisps*” on separate lines",
+      "shown": "Cassava crisps",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 13,
+      "printed": "“Lotus” and “Roots” on separate lines",
+      "shown": "Lotus roots",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 13,
+      "printed": "“Sunblush” and “Tomatoes” on separate lines",
+      "shown": "Sunblush tomatoes",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 13,
+      "printed": "“Turmeric” and “Root” on separate lines",
+      "shown": "Turmeric root",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 13,
+      "printed": "“Water” and “Chestnuts” on separate lines",
+      "shown": "Water chestnuts",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 13,
+      "printed": "“White” and “Asparagus” on separate lines",
+      "shown": "White asparagus",
+      "reason": "One food split across two lines."
+    },
+    {
+      "page": 14,
+      "printed": "Mannitol saccharin – E954",
+      "shown": "Mannitol / Saccharin – E954",
+      "reason": "Two foods run together on one line."
+    },
+    {
+      "page": 15,
+      "printed": "Sago Tapioca and tapioca starch – NOT ready to serve milk puddings including sago and tapioca",
+      "shown": "Sago / Tapioca and tapioca starch",
+      "reason": "Two foods run together on one line."
+    }
+  ]
+}
