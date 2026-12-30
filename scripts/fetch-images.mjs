@@ -20,13 +20,21 @@ const CREDITS = "src/data/images.json";
 const FREE = /^(cc0|cc[ -]by([ -]sa)?\b|public domain|pd\b|no restrictions|attribution|fal\b|gfdl)/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+const paused = new Map(); // host -> time it asked us to come back
+
 async function get(url, tries = 10) {
+  const { host } = new URL(url);
+  if (paused.get(host) > Date.now()) throw new Error(`${host} asked us to wait, run again later`);
   for (let i = 1; ; i++) {
     const r = await fetch(url, { headers: { "User-Agent": UA } });
     if (r.ok) return r;
     if (i === tries || (r.status !== 429 && r.status < 500)) throw new Error(`${r.status} ${url}`);
     const seconds = Math.max(Number(r.headers.get("retry-after")) + 1, 2 * i);
-    console.log(`  ${r.status} from ${new URL(url).host}, waiting ${seconds}s`);
+    console.log(`  ${r.status} from ${host}, wait ${seconds}s`);
+    if (seconds > 90) {
+      paused.set(host, Date.now() + seconds * 1000);
+      throw new Error(`${host} asked for a ${seconds}s wait, run again later`);
+    }
     await sleep(seconds * 1000);
   }
 }
@@ -35,13 +43,18 @@ const api = async (host, params) =>
 const plain = (html = "") =>
   html.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
 
+const CACHE = "node_modules/.cache/photo-lookups.json";
+await mkdir("node_modules/.cache", { recursive: true });
+const cache = existsSync(CACHE) ? JSON.parse(await readFile(CACHE, "utf8")) : {};
 const chunks = (list, n) => Array.from({ length: Math.ceil(list.length / n) }, (_, i) => list.slice(i * n, i * n + n));
 
 /** Look up many titles at once. Returns a function from title to page. */
 async function lookup(host, titles, params) {
   const moved = new Map(), pages = new Map();
   for (const batch of chunks([...new Set(titles)], 50)) {
-    const { query } = await api(host, { titles: batch.join("|"), ...params });
+    const key = JSON.stringify([host, batch, params]);
+    const { query } = (cache[key] ??= await api(host, { titles: batch.join("|"), ...params }));
+    await writeFile(CACHE, JSON.stringify(cache));
     for (const m of [...(query.normalized ?? []), ...(query.redirects ?? [])]) moved.set(m.from, m.to);
     for (const p of query.pages) pages.set(p.title, p);
   }
