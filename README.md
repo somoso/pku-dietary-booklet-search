@@ -58,6 +58,12 @@ the credits, which the site shows with each food. To change a photo, edit
 `data/image-titles.json` and run `npm run images -- food-id`. Behind a proxy, set
 `NODE_USE_ENV_PROXY=1` first.
 
+## Making changes
+
+The [GitLab project](https://gitlab.com/soheb/pku-dietary-booklet-search) is the main
+one, and GitHub is a copy. Open a merge request into `main` on GitLab: `.gitlab-ci.yml`
+runs the tests and the build on each one.
+
 ## Netlify
 
 Import the repository in Netlify. `netlify.toml` already sets the build command,

@@ -1,0 +1,30 @@
+# Tests and builds the site on every merge request and on main.
+# Netlify does the publishing, so no secrets are needed here.
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == "main"
+
+default:
+  image: node:22 # keep in step with NODE_VERSION in netlify.toml
+  interruptible: true
+  cache:
+    key:
+      files: [package-lock.json]
+    paths: [.npm/]
+  before_script:
+    - npm ci --cache .npm --prefer-offline
+
+test:
+  stage: test
+  script:
+    - npm test
+
+build:
+  stage: test # runs alongside the tests
+  script:
+    - npm run build
+  artifacts:
+    paths: [dist/]
+    expire_in: 1 week
