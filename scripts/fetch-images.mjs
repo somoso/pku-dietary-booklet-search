@@ -20,6 +20,9 @@ const CREDITS = "src/data/images.json";
 const FREE = /^(cc0|cc[ -]by([ -]sa)?\b|public domain|pd\b|no restrictions|attribution|fal\b|gfdl)/i;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Foods the automatic crop cuts off: which part of the photo to keep.
+const CROP = { "banana-blossom": "bottom" };
+
 const paused = new Map(); // host -> time it asked us to come back
 
 async function get(url, tries = 10) {
@@ -122,7 +125,7 @@ for (const [id, file] of files) {
       await sleep(400);
     }
     const bytes = downloads.get(url);
-    await sharp(bytes).rotate().resize(640, 480, { fit: "cover", position: "attention" }).webp({ quality: 74 }).toFile(`${DIR}/${id}.webp`);
+    await sharp(bytes).rotate().resize(640, 480, { fit: "cover", position: CROP[id] ?? "attention" }).webp({ quality: 74 }).toFile(`${DIR}/${id}.webp`);
     credits[id] = { src: `/images/foods/${id}.webp`, ...credit };
     await save();
     console.log(id);
