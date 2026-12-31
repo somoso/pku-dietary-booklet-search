@@ -4,6 +4,7 @@ import { Pager } from "./Pager";
 import { samePlace } from "./pageNumbers";
 import { ROWS, useColumns } from "./paging";
 import { search, type Filters } from "./search";
+import { ThemeToggle } from "./ThemeToggle";
 import { Disclaimer, hasAccepted, Welcome } from "./Welcome";
 
 const ORDER: Light[] = ["red", "amber", "green"];
@@ -257,6 +258,7 @@ export default function App() {
     <>
       <header>
         <div className="wrap">
+          <ThemeToggle />
           <h1>Can I eat this on a PKU diet?</h1>
           <p>Look up {foods.length} foods from the NSPKU 2026 booklet, for people prescribed up to 15 g protein a day.</p>
           <p><a href="#labels">Reading labels and counting exchanges</a></p>

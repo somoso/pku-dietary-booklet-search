@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
   --bg: #fff;
   --panel: #f4eff5;
   --tile: #e6dde8;
@@ -17,22 +17,22 @@
   --amber: #f7a823;
   --green: #0a7a3f;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #17101a;
-    --panel: #271c2b;
-    --tile: #3a2c3f;
-    --tile-ink: #8f7a96;
-    --ink: #f3ecf5;
-    --soft: #bbaac1;
-    --line: #56455c;
-    --accent: #e3c6ea;
-    --on-accent: #26152a;
-    --focus: #8ab6ff;
-  }
-  .photo { filter: brightness(0.92); }
-  .tag .icon { color: color-mix(in srgb, var(--c), #fff 25%); }
+/* public/theme.js sets data-theme from the saved choice or the browser */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #17101a;
+  --panel: #271c2b;
+  --tile: #3a2c3f;
+  --tile-ink: #8f7a96;
+  --ink: #f3ecf5;
+  --soft: #bbaac1;
+  --line: #56455c;
+  --accent: #e3c6ea;
+  --on-accent: #26152a;
+  --focus: #8ab6ff;
 }
+[data-theme="dark"] .photo { filter: brightness(0.92); }
+[data-theme="dark"] .tag .icon { color: color-mix(in srgb, var(--c), #fff 25%); }
 * { box-sizing: border-box; min-width: 0; }
 body {
   margin: 0;
@@ -54,6 +54,12 @@ a { color: inherit; }
 /* Header */
 header { background: var(--plum); color: #fff; padding-block: clamp(28px, 5vw, 60px) clamp(24px, 4vw, 48px); }
 h1 { font-size: clamp(34px, 5.6vw, 60px); line-height: 1.04; font-weight: 850; letter-spacing: -0.025em; text-wrap: balance; }
+.theme { float: right; display: flex; margin: 0 0 8px 24px; padding: 3px; border: 1.5px solid #8d6f94; border-radius: 26px; }
+.theme label { position: relative; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; cursor: pointer; }
+.theme svg { width: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.theme label:hover { background: rgb(255 255 255 / 0.14); }
+.theme label:has(:checked) { background: #fff; color: var(--plum); }
+.theme label:has(:focus-visible) { outline: 3px solid var(--amber); outline-offset: 2px; }
 header p { max-width: 60ch; margin-top: 12px; color: #e6d9e8; }
 header p + p { margin-top: 2px; color: #fff; }
 header a { display: inline-block; padding-block: 10px; font-weight: 650; text-underline-offset: 4px; }
@@ -167,6 +173,8 @@ footer summary { min-height: 44px; padding-block: 10px; cursor: pointer; font-we
 footer li { margin-top: 10px; font-size: 16px; }
 
 @media (max-width: 640px) {
+  header { padding-top: 12px; }
+  .theme { float: none; width: fit-content; margin: 0 0 14px auto; }
   header input { height: 58px; padding-left: 52px; font-size: 18px; }
   header form svg { left: 16px; }
   .light { flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px 12px 16px; position: relative; }
