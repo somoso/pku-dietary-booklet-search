@@ -3,6 +3,20 @@
 A searchable traffic-light food list for people with PKU, built from the NSPKU
 *Dietary Information Booklet* (2026). Static site: Vite, React and TypeScript.
 
+## Setup
+
+With [mise](https://mise.jdx.dev/getting-started.html) installed, this downloads the
+right Node and Python and then the project's packages:
+
+```bash
+mise trust
+mise install
+mise run setup
+mise run dev     # local site
+```
+
+`mise tasks` lists the other shortcuts. Without mise, use Node 22.12 or newer:
+
 ```bash
 npm install
 npm run dev      # local site
@@ -12,8 +26,10 @@ npm run build    # output in dist/
 
 ## From PDF to JSON
 
+With mise, `mise run data path/to/booklet.pdf` does both steps. By hand:
+
 ```bash
-pip install pdfplumber
+pip install -r scripts/requirements.txt
 python3 scripts/extract.py path/to/booklet.pdf   # -> data/raw.json, exactly as printed
 python3 scripts/build_foods.py                   # -> src/data/foods.json, used by the site
 ```

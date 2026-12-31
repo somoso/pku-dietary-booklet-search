@@ -1,0 +1,38 @@
+# Tools and shortcuts for working on this project. See https://mise.jdx.dev
+# `mise install` downloads the tools, `mise run setup` installs the packages.
+
+[tools]
+node = "22"      # keep in step with NODE_VERSION in netlify.toml
+python = "3.13"  # only needed to rebuild the data from the PDF
+
+[env]
+# Keeps the Python packages inside the project.
+# --seed adds pip, which uv (used by mise when installed) leaves out.
+_.python.venv = { path = ".venv", create = true, uv_create_args = ["--seed"] }
+
+[tasks.setup]
+description = "Install the project's packages"
+run = [
+  "npm ci",
+  "python -m pip install -r scripts/requirements.txt",
+]
+
+[tasks.dev]
+description = "Run the site locally"
+run = "npm run dev"
+
+[tasks.test]
+description = "Check the data and search"
+run = "npm test"
+
+[tasks.build]
+description = "Build the site into dist/"
+run = "npm run build"
+
+[tasks.data]
+description = "Rebuild the food list from the booklet PDF"
+usage = 'arg "<pdf>" help="Path to the booklet PDF"'
+run = [
+  'python scripts/extract.py "$usage_pdf"',
+  "python scripts/build_foods.py",
+]

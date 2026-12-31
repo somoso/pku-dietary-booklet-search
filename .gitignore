@@ -2,6 +2,7 @@ node_modules/
 dist/
 .netlify/
 __pycache__/
+.venv/
 *.log
 .DS_Store
 # The booklet is NSPKU copyright: keep the PDF out of the repository.
