@@ -17,7 +17,7 @@ body {
   font: 17px/1.5 "Overpass Variable", "Overpass", "Helvetica Neue", Arial, sans-serif;
   overflow-x: clip;
 }
-h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
@@ -70,8 +70,8 @@ header input:focus-visible { outline: 4px solid var(--amber); outline-offset: 0;
 .link { min-height: 44px; padding: 0; border: 0; background: none; text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
 
 /* Results */
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 20px; padding-block: 8px 64px; }
-.grid li { display: grid; content-visibility: auto; contain-intrinsic-size: auto 290px; }
+.grid { display: grid; gap: 20px; padding-block: 8px 32px; } /* columns are set in App.tsx, with the page size */
+.grid li { display: grid; }
 .card { display: flex; flex-direction: column; padding: 0; border: 0; border-radius: 12px; overflow: hidden; background: #f4eff5; text-align: left; }
 .photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #e6dde8; }
 .photo.empty { display: grid; place-items: center; color: #a48faa; font-size: 64px; font-weight: 850; line-height: 1; }
@@ -82,6 +82,16 @@ header input:focus-visible { outline: 4px solid var(--amber); outline-offset: 0;
 .via { display: block; margin-top: 2px; color: var(--soft); font-size: 15px; }
 .verdict { position: relative; display: flex; align-items: center; gap: 8px; padding: 10px 14px 8px; background: var(--c); color: var(--on); --cut: var(--c); font-size: 16px; line-height: 1.2; font-weight: 700; }
 .verdict .icon { margin-top: -2px; }
+.status:focus { outline: none; }
+.pager { display: flex; justify-content: center; align-items: center; gap: 8px; padding-bottom: 64px; }
+.pager ol { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.pager li { min-width: 44px; text-align: center; }
+.pager button { min-width: 44px; min-height: 44px; padding: 4px 10px 1px; border: 1.5px solid transparent; border-radius: 22px; background: none; font-weight: 650; }
+.pager > button { padding-inline: 18px; border-color: var(--line); }
+.pager button:hover:enabled { border-color: var(--plum); }
+.pager button:disabled { opacity: 0.45; cursor: default; }
+.pager [aria-current] { background: var(--plum); color: #fff; }
+.pager .page-of { display: none; padding-inline: 8px; font-weight: 650; }
 .none { max-width: 60ch; padding-block: 32px 80px; }
 .none h2 { font-size: 28px; line-height: 1.15; margin-bottom: 8px; }
 
@@ -108,11 +118,21 @@ body:has(dialog[open]) { overflow: hidden; }
 .sheet > .photo { grid-area: 1 / 1; }
 .sheet-body { grid-area: 1 / 2; }
 
+/* Disclaimer shown on the first visit */
+.welcome { width: min(600px, 100% - 32px); max-height: calc(100dvh - 32px); margin: auto; padding: 32px; border: 0; border-radius: 16px; background: #fff; color: inherit; overflow: auto; }
+.welcome::backdrop { background: rgb(38 21 42 / 0.86); }
+.welcome h2 { font-size: 34px; line-height: 1.08; font-weight: 850; letter-spacing: -0.02em; outline: none; }
+.welcome p { margin-top: 14px; }
+.welcome-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.welcome-actions button { flex: 1 1 auto; min-height: 52px; padding: 6px 20px 3px; border: 2px solid var(--plum); border-radius: 12px; background: #fff; font-weight: 700; }
+.welcome-actions .accept { background: var(--plum); color: #fff; }
+
 /* Guidance and footer */
 .guide { background: #f4eff5; padding-block: clamp(36px, 5vw, 64px); }
 .guide h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.08; font-weight: 850; letter-spacing: -0.02em; }
-.guide dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px 40px; margin-top: 28px; }
-.guide dt { font-size: 20px; font-weight: 750; margin-bottom: 4px; }
+.guide section { max-width: 68ch; margin-top: 32px; }
+.guide h3 { font-size: 22px; line-height: 1.25; font-weight: 750; }
+.guide p { margin-top: 6px; }
 footer { background: var(--plum); color: #fff; padding-block: 40px 48px; }
 footer p, footer li { max-width: 75ch; }
 footer p + p, footer details { margin-top: 14px; }
@@ -129,7 +149,9 @@ footer li { margin-top: 10px; font-size: 16px; }
   .count { position: absolute; top: 14px; right: 12px; }
   .chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding-inline: 16px; scrollbar-width: none; }
   .chips button { flex: none; }
-  .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .grid { gap: 12px; }
+  .pager ol { display: none; }
+  .pager .page-of { display: block; }
   .card-name { font-size: 17px; }
   .card-text { padding: 11px 11px 9px; }
   .verdict { padding: 9px 11px 7px; font-size: 14.5px; }
