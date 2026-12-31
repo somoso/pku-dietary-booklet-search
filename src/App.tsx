@@ -1,12 +1,17 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { booklet, categories, foods, LIGHTS, photos, type Food, type Light } from "./data";
+import { Pager } from "./Pager";
+import { samePlace } from "./pageNumbers";
+import { ROWS, useColumns } from "./paging";
 import { search, type Filters } from "./search";
+import { Disclaimer, hasAccepted, Welcome } from "./Welcome";
 
 const ORDER: Light[] = ["red", "amber", "green"];
 const byId = new Map(foods.map((f) => [f.id, f]));
 
 interface UrlState extends Filters {
   food: string | null;
+  page: number;
 }
 
 function readUrl(): UrlState {
@@ -19,12 +24,13 @@ function readUrl(): UrlState {
     light: ORDER.includes(light as Light) ? (light as Light) : null,
     category: category && categories.includes(category) ? category : null,
     food: food && byId.has(food) ? food : null,
+    page: Math.max(1, Math.floor(Number(p.get("page"))) || 1),
   };
 }
 
 function toUrl(state: UrlState) {
   const p = new URLSearchParams();
-  for (const [k, v] of Object.entries(state)) if (v) p.set(k, v);
+  for (const [k, v] of Object.entries(state)) if (v && !(k === "page" && v === 1)) p.set(k, String(v));
   const s = p.toString();
   return s ? `?${s}` : location.pathname;
 }
@@ -177,6 +183,8 @@ function Details({ food, onClose }: { food: Food; onClose: () => void }) {
 
 export default function App() {
   const [state, setState] = useState(readUrl);
+  const [accepted, setAccepted] = useState(hasAccepted);
+  const results = useRef<HTMLDivElement>(null);
   const openedHere = useRef(false);
 
   useEffect(() => {
@@ -186,7 +194,7 @@ export default function App() {
   }, []);
 
   const filter = (change: Partial<Filters>) => {
-    const next = { ...state, ...change };
+    const next = { ...state, ...change, page: 1 };
     history.replaceState(null, "", toUrl(next));
     setState(next);
   };
@@ -220,6 +228,26 @@ export default function App() {
       m.set(h.food.category, (m.get(h.food.category) ?? 0) + 1);
     return m;
   }, [q, light]);
+
+  const columns = useColumns();
+  const size = columns * ROWS;
+  const pages = Math.max(1, Math.ceil(hits.length / size));
+  const page = Math.min(state.page, pages);
+  const lastSize = useRef(size);
+  useEffect(() => {
+    if (lastSize.current === size) return;
+    const next = { ...state, page: samePlace(state.page, lastSize.current, size) };
+    lastSize.current = size;
+    history.replaceState(null, "", toUrl(next));
+    setState(next);
+  }, [size]);
+  const goTo = (n: number) => {
+    const next = { ...state, page: n };
+    history.pushState(null, "", toUrl(next));
+    setState(next);
+    results.current!.focus({ preventScroll: true });
+    results.current!.scrollIntoView();
+  };
 
   const food = state.food ? byId.get(state.food) : undefined;
   const filtered = state.q || light || category;
@@ -263,15 +291,18 @@ export default function App() {
             })}
           </div>
 
-          <div className="status">
-            <p aria-live="polite">{hits.length} {hits.length === 1 ? "food" : "foods"}{light && `, ${LIGHTS[light].label.toLowerCase()} only`}{category && `, in ${category.toLowerCase()}`}</p>
+          <div className="status" ref={results} tabIndex={-1}>
+            <p aria-live="polite">{hits.length} {hits.length === 1 ? "food" : "foods"}{light && `, ${LIGHTS[light].label.toLowerCase()} only`}{category && `, in ${category.toLowerCase()}`}{pages > 1 && <span className="sr">, page {page} of {pages}</span>}</p>
             {filtered && <button type="button" className="link" onClick={reset}>Clear search and filters</button>}
           </div>
 
           {hits.length ? (
-            <ul className="grid">
-              {hits.map((h) => <Card key={h.food.id} food={h.food} via={h.via} onOpen={() => open(h.food.id)} />)}
-            </ul>
+            <>
+              <ul className="grid" style={{ gridTemplateColumns: `repeat(${columns}, 1fr)` }}>
+                {hits.slice((page - 1) * size, page * size).map((h) => <Card key={h.food.id} food={h.food} via={h.via} onOpen={() => open(h.food.id)} />)}
+              </ul>
+              <Pager page={page} pages={pages} onPage={goTo} />
+            </>
           ) : (
             <div className="none">
               <h2>No match in the booklet</h2>
@@ -285,21 +316,19 @@ export default function App() {
       <section className="guide">
         <div className="wrap">
           <h2>Reading labels and counting exchanges</h2>
-          <dl>
-            {booklet.guidance.map((g) => (
-              <div key={g.title}>
-                <dt>{g.title}</dt>
-                <dd>{g.text} <span className="page">Page {g.pages.join(", ")}</span></dd>
-              </div>
-            ))}
-          </dl>
+          {booklet.guidance.map((g) => (
+            <section key={g.title}>
+              <h3>{g.title}</h3>
+              <p>{g.text}</p>
+              <p className="page">{g.pages.length > 1 ? "Pages" : "Page"} {g.pages.join(", ")}</p>
+            </section>
+          ))}
         </div>
       </section>
 
       <footer>
         <div className="wrap">
-          <p><strong>This is an unofficial guide, not medical advice.</strong> It is not produced or checked by NSPKU. Always follow your own dietitian’s advice, and check product labels.</p>
-          <p>Food information comes from the {booklet.source.publisher} {booklet.source.title}, {booklet.source.edition} edition, copyright NSPKU. <a href={booklet.source.url}>Visit nspku.org</a>.</p>
+          <Disclaimer />
           <details>
             <summary>Where this site differs from the printed booklet</summary>
             <p>The booklet has some layout slips. This is how each one was read.</p>
@@ -312,7 +341,8 @@ export default function App() {
         </div>
       </footer>
 
-      {food && <Details key={food.id} food={food} onClose={close} />}
+      {!accepted && <Welcome onAccept={() => setAccepted(true)} />}
+      {accepted && food && <Details key={food.id} food={food} onClose={close} />}
     </>
   );
 }
