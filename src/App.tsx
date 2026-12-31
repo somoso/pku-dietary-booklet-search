@@ -259,6 +259,7 @@ export default function App() {
         <div className="wrap">
           <h1>Can I eat this on a PKU diet?</h1>
           <p>Look up {foods.length} foods from the NSPKU 2026 booklet, for people prescribed up to 15 g protein a day.</p>
+          <p><a href="#labels">Reading labels and counting exchanges</a></p>
           <form role="search" onSubmit={(e) => { e.preventDefault(); (document.activeElement as HTMLElement)?.blur(); }}>
             <label htmlFor="q" className="sr">Search for a food</label>
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
@@ -313,7 +314,7 @@ export default function App() {
         </div>
       </main>
 
-      <section className="guide">
+      <section className="guide" id="labels">
         <div className="wrap">
           <h2>Reading labels and counting exchanges</h2>
           {booklet.guidance.map((g) => (
