@@ -260,7 +260,7 @@ export default function App() {
         <div className="wrap">
           <ThemeToggle />
           <h1>Can I eat this on a PKU diet?</h1>
-          <p>Look up {foods.length} foods from the NSPKU 2026 booklet, for people prescribed up to 15 g protein a day.</p>
+          <p>Look up {foods.length} foods from the NSPKU 2026 booklet, <strong>for people prescribed up to 15 g protein a day.</strong></p>
           <p><a href="#labels">Reading labels and counting exchanges</a></p>
           <form role="search" onSubmit={(e) => { e.preventDefault(); (document.activeElement as HTMLElement)?.blur(); }}>
             <label htmlFor="q" className="sr">Search for a food</label>
