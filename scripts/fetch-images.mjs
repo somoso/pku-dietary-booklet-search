@@ -97,10 +97,16 @@ const files = new Map(wanted.map(([id, t]) => {
   const image = article(t)?.pageimage;
   return [id, t.startsWith("File:") ? t : image && `File:${image.replace(/_/g, " ")}`];
 }));
-const onCommons = await lookup("commons.wikimedia.org", [...files.values()].filter(Boolean), {
-  prop: "imageinfo", iiprop: "url|mime|extmetadata", iiurlwidth: "960",
+const atWidth = (width, names) => lookup("commons.wikimedia.org", names, {
+  prop: "imageinfo", iiprop: "url|mime|extmetadata", iiurlwidth: width,
   iiextmetadatafilter: "Artist|LicenseShortName|LicenseUrl",
 });
+const wide = await atWidth("960", [...files.values()].filter(Boolean));
+// Photos narrower than 960px come back as the original file, whose host blocks
+// scripts for ten minutes at a time. Ask for a 500px thumbnail of those instead.
+const isOriginal = (page) => /\/\/upload\./.test(page?.imageinfo?.[0]?.thumburl ?? page?.imageinfo?.[0]?.url ?? "");
+const narrow = await atWidth("500", [...files.values()].filter((f) => f && isOriginal(wide(f))));
+const onCommons = (file) => narrow(file) ?? wide(file);
 
 const failed = [];
 const downloads = new Map(); // several foods can share one photo
